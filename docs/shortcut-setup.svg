@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 140" width="620" height="140">
+  <title>Set up the queue in On My iPhone</title>
+  <desc>Tap Set Up Shortcut. Change Folder to On My iPhone, tap Open and then Add Shortcut.</desc>
+  <rect width="620" height="140" rx="19" fill="#eef2f7"/>
+  <g fill="white" stroke="#d9e0e9">
+    <rect x="10" y="12" width="182" height="116" rx="14"/>
+    <rect x="226" y="12" width="168" height="116" rx="14"/>
+    <rect x="428" y="12" width="182" height="116" rx="14"/>
+  </g>
+  <path d="M198 70h21l-8-8m8 8-8 8m189-8h21l-8-8m8 8-8 8" stroke="#556579" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="system-ui,sans-serif" font-weight="600" font-size="17" text-anchor="middle">
+    <rect x="82" y="23" width="38" height="38" rx="9" fill="#ff896c"/>
+    <path d="M89 40l12 8 12-8v5l-12 8-12-8zm0-3 12-8 12 8-12 8z" fill="white"/>
+    <rect x="18" y="73" width="166" height="39" rx="20" fill="#006bdb"/>
+    <text x="101" y="98" fill="white">Set Up Shortcut</text>
+    <text x="310" y="40" fill="#16212c">Folder</text>
+    <text x="310" y="69" fill="#556579" font-size="16">Shortcuts</text>
+    <path d="M310 75v12m-5-5 5 5 5-5" stroke="#64748b" stroke-linecap="round" fill="none" stroke-width="2"/>
+    <text x="310" y="111" fill="#0062cb">On My iPhone</text>
+    <rect x="479" y="25" width="80" height="34" rx="17" fill="#e4f2ff"/>
+    <text x="519" y="48" fill="#0062cb">Open</text>
+    <rect x="436" y="73" width="166" height="39" rx="20" fill="#006bdb"/>
+    <text x="519" y="98" fill="white">⊕ Add Shortcut</text>
+  </g>
+</svg>

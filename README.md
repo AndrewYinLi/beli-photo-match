@@ -1,33 +1,27 @@
 # Beli Photo Match
 
-Turn iPhone meal photos into restaurant names, addresses and Google Maps links for Beli.
+Save meal photos as you go. Upload them together to get restaurant names, addresses and Google Maps links for Beli.
 
 ## Set up once
 
-### 1. Install the iPhone Shortcut
+1. If you have the old ZIP-making Shortcut, remove it first. [**Download BeliMatch.shortcut**](https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/BeliMatch.shortcut) in Safari. Open it in Files and tap **Set Up Shortcut**. Tap the blue folder name and choose **Browse → On My iPhone → Open**. Tap **Add Shortcut**.
 
-[**Download BeliMatch.shortcut**](https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/BeliMatch.shortcut) in Safari. Open it in **Files → Downloads** and tap **Add Shortcut**. If the editor opens, tap **‹** to go back.
+   <a href="https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/BeliMatch.shortcut"><img src="docs/shortcut-setup.svg" alt="Set Up Shortcut, change Folder from Shortcuts to On My iPhone, then Add Shortcut." width="620"></a>
 
-<a href="https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/BeliMatch.shortcut"><img src="docs/install.png" alt="Open the orange BeliMatch.shortcut file and tap the blue Add Shortcut button." width="620"></a>
+2. [**Download the plugin ZIP**](https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/beli-photo-match.zip). Keep it zipped. In [ChatGPT Plugins](https://chatgpt.com/plugins) on the web, choose **Add ZIP file** and install it on the account you use on iPhone. [Missing that option?](docs/help.md#alternative-setup)
 
-### 2. Install the ChatGPT plugin
+   <a href="https://chatgpt.com/plugins"><img src="docs/plugin-setup.svg" alt="In Plugins, choose Add ZIP file and select beli-photo-match.zip." width="620"></a>
 
-[**Download beli-photo-match.zip**](https://github.com/AndrewYinLi/beli-photo-match/releases/latest/download/beli-photo-match.zip). Keep it zipped. In [ChatGPT Plugins](https://chatgpt.com/plugins) on the web, choose **Add ZIP file**, select the download and tap **Install** if prompted. Use the same account and workspace on your iPhone.
+## Add now, match later
 
-<a href="https://chatgpt.com/plugins"><img src="docs/plugin-setup.svg" alt="Plugin setup diagram. Open Plugins, choose Add ZIP file, then select beli-photo-match.zip." width="620"></a>
+**Add** · In Photos, select one or more pictures and tap **Share → BeliMatch**. Repeat anytime. Each copy shows the time and precise location when available.
 
-[No Add ZIP file option?](docs/help.md#alternative-setup)
+<img src="docs/queue.svg" alt="In Photos, tap Share, scroll to BeliMatch and tap it. The labeled copies accumulate in Files in the BeliMatch folder." width="620">
 
-## Match your photos
-
-In **Shortcuts**, tap **BeliMatch**. Pick meal photos, tap **✓** and check the GPS count. Tap **Share ZIP for ChatGPT**, then **Allow Once** if asked. Choose **Save to Files → On My iPhone → Save**.
-
-<img src="docs/export.png" alt="Tap BeliMatch, choose Share ZIP for ChatGPT and tap Save to Files." width="620">
-
-In [ChatGPT](https://chatgpt.com/), attach the new **Beli-…zip** with **+**. Type `@`, select **Beli Photo Match** from the menu, then finish the message.
+**Match** · In ChatGPT, type `@` and select **Beli Photo Match**. Tap **+ → Files → On My iPhone → BeliMatch**, select the copies together and send this message.
 
 > `@Beli Photo Match Find these restaurants.`
 
-The photo ZIP includes precise locations when available. Deleting it in Files leaves your originals in Photos.
+**Clear** · After checking the whole batch, tap **Shortcuts → BeliMatch → Clear queue**. This removes all queued copies. Your originals stay in Photos.
 
-[Help](docs/help.md) · [Build from source](shortcut/README.md)
+[Help and privacy](docs/help.md) · [Build from source](shortcut/README.md)

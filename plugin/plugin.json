@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "beli-photo-match",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Match iPhone meal photos to restaurant branches using GPS, capture times, visual clues and Google Maps.",
   "author": { "name": "AndrewYinLi" },
   "repository": "https://github.com/AndrewYinLi/beli-photo-match",
@@ -10,7 +10,7 @@
       "interface": {
         "displayName": "Beli Photo Match",
         "shortDescription": "Find restaurants from photos",
-        "longDescription": "Attach a BeliMatch trip ZIP or labeled meal photos to identify restaurant branches. Get Apple Maps names, Google Maps links and addresses, with uncertain matches flagged for review.",
+        "longDescription": "Attach the labeled meal photos from your BeliMatch folder in one batch. Get restaurant names, Google Maps links and addresses, with uncertain matches flagged for review.",
         "developerName": "AndrewYinLi",
         "category": "Productivity",
         "capabilities": [],

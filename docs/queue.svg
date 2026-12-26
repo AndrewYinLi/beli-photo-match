@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="148" viewBox="0 0 620 148">
+  <title>Queue a photo in Files</title>
+  <desc>Tap the share icon in Photos and choose BeliMatch. A labeled JPEG is saved in the BeliMatch folder.</desc>
+  <rect width="620" height="148" rx="19" fill="#eef2f7"/>
+  <g fill="white" stroke="#d9e0e9">
+    <rect x="10" y="12" width="136" height="124" rx="14"/>
+    <rect x="180" y="12" width="211" height="124" rx="14"/>
+    <rect x="425" y="12" width="185" height="124" rx="14"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path d="M152 74h21l-8-8m8 8-8 8m224-8h21l-8-8m8 8-8 8" stroke="#556579" stroke-width="2.5"/>
+    <rect x="193" y="25" width="185" height="98" rx="12" fill="#f3f5f8"/>
+    <rect x="193" y="73" width="185" height="50" rx="12" fill="#e3f1ff" stroke="#006bdb" stroke-width="2"/>
+    <circle cx="78" cy="60" r="28" fill="#e3f1ff"/>
+    <path d="M72 53h-7v23h26V53h-7m-6 11V40m-7 7 7-7 7 7" stroke="#006bdb" stroke-width="3"/>
+    <path d="M207 58V40h10l4 4h12v14Z" stroke="#667587" stroke-width="2"/>
+    <path d="M207 95l13-8 13 8-13 8zm0 4 13 8 13-8v5l-13 8-13-8z" fill="#142649"/>
+    <path d="M480 84V34a5 5 0 0 1 5-5h20l9 8h36a5 5 0 0 1 5 5v42z" fill="#1786da"/>
+    <path d="M480 50q0-4 5-4h65q5 0 5 4v33q0 5-5 5h-65q-5 0-5-5z" fill="#52b9fa"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#16212c">
+    <text x="78" y="115" text-anchor="middle">Share</text>
+    <text x="247" y="56" font-weight="400" fill="#566679">Save to Files</text>
+    <text x="247" y="105" fill="#005ab8">BeliMatch</text>
+    <text x="517" y="115" text-anchor="middle">BeliMatch</text>
+  </g>
+</svg>

@@ -2,7 +2,10 @@
   "name": "match-for-beli",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node build.mjs" },
+  "scripts": {
+    "build": "node build.mjs && npm run build:plugin",
+    "build:plugin": "node ../plugin/build.mjs"
+  },
   "engines": { "node": ">=20" },
   "dependencies": { "shortcutkit": "3.2.0" }
 }

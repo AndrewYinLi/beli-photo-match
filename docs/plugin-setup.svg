@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="112" viewBox="0 0 620 112">
+  <title>Plugin setup on ChatGPT web</title>
+  <desc>In Plugins choose Add ZIP file and select beli-photo-match.zip.</desc>
+  <rect x=".5" y=".5" width="619" height="111" rx="20" fill="#EEF2F7" stroke="#E0E6EE"/>
+  <g fill="white" stroke="#D9E0E9">
+    <rect x="13" y="15" width="137" height="82" rx="14"/>
+    <rect x="193" y="15" width="160" height="82" rx="14"/>
+    <rect x="396" y="15" width="211" height="82" rx="14"/>
+  </g>
+  <g fill="none" stroke="#556579" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M161 56h21m-8-8 8 8-8 8M364 56h21m-8-8 8 8-8 8"/>
+    <g stroke="#182533" stroke-width="2">
+      <rect x="70" y="28" width="9" height="9" rx="2"/>
+      <rect x="84" y="28" width="9" height="9" rx="2"/>
+      <rect x="70" y="42" width="9" height="9" rx="2"/>
+      <path d="M84 46.5h9m-4.5-4.5v9"/>
+      <path d="M273 28v23m-11.5-11.5h23"/>
+      <path d="M492 27h12l7 7v18h-19zm11 0v8h8m-13 3h2m-2 4h2m-2 4h2"/>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#16212C">
+    <text x="81.5" y="80">Plugins</text>
+    <text x="273" y="80">Add ZIP file</text>
+    <text x="501.5" y="80" font-size="17">beli-photo-match.zip</text>
+  </g>
+</svg>

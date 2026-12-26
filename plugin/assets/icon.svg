@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>Beli Photo Match</title>
+  <rect width="128" height="128" rx="31" fill="#EA5934"/>
+  <path fill="white" d="M64 15a39 39 0 0 0-39 39c0 23 25 49 35 59a6 6 0 0 0 8 0c10-10 35-36 35-59a39 39 0 0 0-39-39Z"/>
+  <g fill="none" stroke="#EA5934" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 36v14a9 9 0 0 0 18 0V36m-9 0v41"/>
+    <path fill="#EA5934" d="M82 77V36q-10 6-10 24h10"/>
+  </g>
+</svg>

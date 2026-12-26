@@ -1,0 +1,4 @@
+*.bundle
+*.shortcut
+.DS_Store
+/shortcut/dist/
